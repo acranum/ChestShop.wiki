@@ -1,16 +1,18 @@
-# 📦 ChestShop Developer API  
+# ChestShop Developer API  
 **Documentation – Start Page**
 
 
 ## 1. Introduction
-- 1.1 What is the ChestShop Developer API?
-- 1.2 Purpose and Scope
-- 1.3 Supported Platforms (Bukkit / Paper)
-- 1.4 Basic Concepts
+### 1.1 What is the ChestShop Developer API?
+The ChestShop Developer API allows developers to interact directly with ChestShop’s core functionality. It provides hooks and utilities to create custom integrations, extend shop behavior, and respond to ChestShop-related events. Using the API, plugins can access shop data, validate transactions, and implement additional features while remaining fully compatible with ChestShop. 
 
 
 ## 2. Getting Started
-- 2.1 Obtaining the `ChestShopAPI` instance
+### 2.1 Adding the ChestShop API to Your Project
+To use the ChestShop Developer API, you need to add the ChestShop API JAR to your project’s dependencies.  
+Download the API JAR from the official ChestShop repository or releases page and include it in your build path.
+
+### 2.1 Obtaining the `ChestShopAPI` instance
 - 2.2 Basic Usage
 - 2.3 Recommended Usage Patterns
 
